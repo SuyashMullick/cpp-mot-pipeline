@@ -1,0 +1,33 @@
+# Build directories
+build/
+bin/
+lib/
+
+# Assets and Models (don't commit large files)
+assets/
+models/
+
+# Output files
+*.mp4
+*.jsonl
+*.avi
+*.mkv
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Temporary/Backup
+*.bak
+*.tmp
+
+.cache
